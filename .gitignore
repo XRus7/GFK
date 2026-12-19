@@ -3,3 +3,4 @@ __pycache__/
 *.bak
 *.log
 hosts.*.bak
+.DS_Store
